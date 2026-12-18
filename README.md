@@ -1,4 +1,4 @@
-# 🌟 Profolio Site V2🌟  
+# 🌟 Profolio Site🌟  
 
 A **simple, clean, and modern** portfolio website created by **We R Developer**. Built with **HTML**, **CSS**, and **JavaScript**, this site is perfect for showcasing your projects, skills, and personal journey. 🎨  
 
@@ -12,4 +12,4 @@ A **simple, clean, and modern** portfolio website created by **We R Developer**.
 
 ---
 
-# ⚡ SEE DEMO : [CLICK HERE](https://werdeveloper.vercel.app)
+# ⚡ SEE DEMO : [CLICK HERE](https://rein-portfolio-beta.vercel.app/)
